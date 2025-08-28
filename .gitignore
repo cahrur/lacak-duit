@@ -1,0 +1,46 @@
+# Root
+.env
+.env.*
+*.env
+*.log
+logs/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/coverage/
+frontend/*.log
+frontend/.env
+frontend/.env.*
+
+# Vite/Build
+*.tsbuildinfo
+
+# Go / Backend
+backend/.env
+backend/coverage.out
+backend/tmp/
+backend/bin/
+backend/*.log
+
+# MySQL dumps
+*.sql
+*.sql.gz
+
+# IDE / Editors
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+
+# Credentials (avoid committing secrets)
+*service-account*.json
+*credentials*.json
+*.pem
+*.key
